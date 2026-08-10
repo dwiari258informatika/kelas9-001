@@ -1,0 +1,47 @@
+* {margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI', Roboto, sans-serif;}
+body {background:linear-gradient(135deg,#e6f2ff,#f0f8ff);color:#333;line-height:1.6;}
+.container {max-width:1200px;margin:0 auto;padding:0 1rem;}
+
+/* Navbar */
+.navbar {background:rgba(44,90,160,0.95);padding:1rem 0;position:sticky;top:0;z-index:99;backdrop-filter:blur(8px);}
+.navbar .container {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;}
+.logo {color:white;font-weight:bold;font-size:1.2rem;text-decoration:none;}
+.nav-links {display:flex;list-style:none;gap:1.5rem;}
+.nav-links a {color:white;text-decoration:none;transition:0.3s;}
+.nav-links a:hover {color:#ffd700;}
+.btn-primary {background:#ffd700;color:#222;padding:0.5rem 1rem;border-radius:6px;font-weight:bold;}
+.btn-primary:hover {background:#ffec40 !important;color:#222 !important;}
+.menu-toggle {display:none;color:white;font-size:1.5rem;cursor:pointer;}
+
+/* Hero */
+.hero {padding:3rem 0;text-align:center;color:white;background:linear-gradient(135deg,#2c5aa0,#4278c9);}
+.small-hero {padding:1.5rem 0;}
+
+/* Card & Animasi */
+.card {background:white;border-radius:12px;padding:2rem;box-shadow:0 6px 15px rgba(0,0,0,0.1);margin-bottom:2rem;transition:transform 0.3s;}
+.card:hover {transform:translateY(-4px);}
+.fade-in {opacity:0;transform:translateY(20px);transition:0.6s ease;}
+.fade-in.show {opacity:1;transform:translateY(0);}
+
+/* Ilustrasi */
+.ilustrasi {background:linear-gradient(120deg,#e6f0ff,#d9e8fc);border-radius:8px;padding:1.2rem;margin:1rem 0;text-align:center;}
+.ilustrasi-box {color:#204b8c;font-style:italic;}
+.rotate {animation:putar 6s linear infinite;}
+@keyframes putar {100%{transform:rotate(360deg);}}
+
+/* Soal & Form */
+.soal {padding:1rem 0;border-bottom:1px dashed #cce0f5;}
+label,select,input {display:block;margin:0.5rem 0.5rem 0.5rem 0;cursor:pointer;padding:0.4rem;border-radius:5px;border:1px solid #ccc;}
+.btn-kirim {background:#28a745;color:white;border:none;padding:0.9rem 2rem;border-radius:8px;font-size:1rem;font-weight:bold;margin-top:1.5rem;cursor:pointer;transition:0.3s;}
+.btn-kirim:disabled {background:#999;cursor:not-allowed;}
+.hasil {background:#f8fff9;border-left:5px solid #28a745;}
+
+/* Footer */
+.footer {background:#2c5aa0;color:white;text-align:center;padding:1.5rem;margin-top:2rem;}
+
+/* Responsif HP */
+@media(max-width:768px){
+    .menu-toggle {display:block;}
+    .nav-links {position:absolute;top:100%;left:0;width:100%;background:rgba(44,90,160,0.98);flex-direction:column;padding:1rem 0;display:none;}
+    .nav-links.active {display:flex;}
+}
